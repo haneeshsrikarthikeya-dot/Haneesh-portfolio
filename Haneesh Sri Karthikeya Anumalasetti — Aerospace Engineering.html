@@ -1,0 +1,2685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haneesh Sri Karthikeya Anumalasetti — Aerospace Engineering</title>
+  <meta name="description" content="Portfolio of Haneesh Sri Karthikeya Anumalasetti, B.Tech Aerospace Engineering student at Lovely Professional University focused on rocket propulsion and aerospace research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9F7F3;
+      --surface: #FFFFFF;
+      --surface-soft: #F2EEE7;
+      --ink: #1C1B19;
+      --ink-muted: #5C574F;
+      --ink-subtle: #857E73;
+      --border: #E4DDD2;
+      --border-strong: #D0C7B9;
+      --accent: #B8502C;
+      --accent-hover: #994021;
+      --accent-soft: #F9EDE8;
+      --sage: #3A5E4E;
+      --sage-soft: #EBF2EE;
+      --radius: 10px;
+      --max-w: 1040px;
+      --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(249, 247, 243, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+
+    .btn-subtle {
+      background-color: var(--surface-soft);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-subtle:hover {
+      border-color: var(--border-strong);
+      background-color: var(--surface);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 7px 10px;
+      color: var(--ink);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 16px 24px 20px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .mobile-drawer a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      display: block;
+      padding: 4px 0;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 4.8vw, 3.6rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .hero-role {
+      font-size: 1.12rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 22px;
+    }
+
+    .hero-summary {
+      font-size: 0.98rem;
+      color: var(--ink-muted);
+      max-width: 60ch;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-subtle);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Minimalist Schematic SVG Card */
+    .schematic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .schematic-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-subtle);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .schematic-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .schematic-caption {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Sections */
+    .section {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+
+    .section-subtitle {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      max-width: 52ch;
+      margin-top: 6px;
+    }
+
+    /* Cards & Grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .card-soft {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    .pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .badge-current {
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    .badge-planned {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Education Block */
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .edu-degree {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .edu-school {
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    .edu-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      border-left: 1px solid var(--border);
+      padding-left: 28px;
+    }
+
+    .edu-metric-num {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+
+    .edu-metric-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+
+    /* Skills */
+    .skill-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .skill-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+    }
+
+    .skill-list li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border-strong);
+      margin-top: 9px;
+      flex-shrink: 0;
+    }
+
+    .skill-list.current li::before {
+      background: var(--sage);
+    }
+
+    .skill-list.planned li::before {
+      background: var(--accent);
+    }
+
+    /* Project */
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 34px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.65fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .project-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      margin: 12px 0 16px;
+      line-height: 1.25;
+    }
+
+    .project-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .project-points li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    .project-points li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .airfoil-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    /* Roadmap Filter & Grid */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.04em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink-muted);
+      transition: all 0.16s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .sem-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sem-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .sem-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sem-index {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .sem-phase {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .sem-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .sem-desc {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      line-height: 1.62;
+    }
+
+    /* Certifications & Targets */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 24px;
+      list-style: none;
+      margin-top: 18px;
+    }
+
+    .cert-grid li {
+      font-size: 0.91rem;
+      color: var(--ink-muted);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .cert-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .target-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .target-tag {
+      padding: 9px 15px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Objective Quote */
+    .objective-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 32px 34px;
+    }
+
+    .objective-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.22rem, 2.2vw, 1.52rem);
+      font-weight: 400;
+      line-height: 1.48;
+      color: var(--ink);
+      margin-top: 12px;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .icon-link-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .icon-link-btn:hover,
+    .icon-link-btn:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .contact-card:hover,
+    .contact-card:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .contact-symbol {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .contact-card:hover .contact-symbol,
+    .contact-card:focus-visible .contact-symbol {
+      background: var(--surface);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .contact-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .contact-arrow {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--ink-subtle);
+      transition: transform 0.18s ease, color 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .contact-card:hover .contact-arrow {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
+
+    .contact-val {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mini-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink-muted);
+      transition: all 0.16s ease;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 32px 0 48px;
+      font-size: 0.84rem;
+      color: var(--ink-subtle);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(28, 27, 25, 0.16);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .hero-grid,
+      .edu-card,
+      .project-card,
+      .two-col,
+      .roadmap-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .edu-metrics {
+        border-left: none;
+        border-top: 1px solid var(--border);
+        padding-left: 0;
+        padding-top: 20px;
+      }
+
+      .nav-links,
+      .nav-actions {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 48px 0 44px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .hero-meta {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card, .card-soft, .edu-card, .project-card, .objective-box {
+        padding: 22px;
+      }
+    }
+
+    /* Clean Print Styles */
+    @media print {
+      .site-header, .hero-actions, .filter-bar, .contact-actions, .toast, .back-top {
+        display: none !important;
+      }
+      body, html {
+        background: #FFFFFF;
+      }
+      .section, .hero {
+        padding: 24px 0;
+      }
+      .card, .sem-card, .edu-card, .project-card, .contact-card {
+        break-inside: avoid;
+      }
+    }
+
+    /* Full-page Scroll-Driven 3D Propulsion Animation Layer */
+    .scroll-3d-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .scroll-3d-layer canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    main, .site-footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    .card, .card-soft, .edu-card, .project-card, .sem-card, .objective-box, .contact-card, .schematic-card {
+      background-color: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .card-soft {
+      background-color: rgba(242, 238, 231, 0.84);
+    }
+
+    .scroll-telemetry {
+      position: fixed;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      pointer-events: none;
+    }
+
+    .scroll-track {
+      width: 2px;
+      height: 112px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .scroll-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 0%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: height 0.08s linear;
+    }
+
+    .scroll-stage-label {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+    }
+
+    @media (max-width: 960px) {
+      .scroll-telemetry {
+        display: none;
+      }
+      .scroll-3d-layer {
+        opacity: 0.55;
+      }
+    }
+
+    @media print {
+      .scroll-3d-layer, .scroll-telemetry {
+        display: none !important;
+      }
+    }
+
+    .nozzle-stage {
+      position: relative;
+      width: 100%;
+      height: 230px;
+      border-radius: 7px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F5F1EA 72%, #ECE6DC 100%);
+      border: 1px solid var(--border);
+      cursor: grab;
+      touch-action: none;
+      user-select: none;
+    }
+
+    .nozzle-stage:active {
+      cursor: grabbing;
+    }
+
+    .nozzle-stage canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    .nozzle-hint {
+      position: absolute;
+      bottom: 8px;
+      left: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+      background: rgba(249, 247, 243, 0.82);
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      pointer-events: none;
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body id="top">
+  <div class="scroll-3d-layer" id="scroll3DLayer" aria-hidden="true"></div>
+  <div class="scroll-telemetry" aria-hidden="true">
+    <div class="scroll-track"><div class="scroll-fill" id="scrollFill"></div></div>
+    <span class="scroll-stage-label" id="scrollStageLabel">01 · COMPONENTS</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Haneesh S. K. Anumalasetti</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#education">Education</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#goals">Goals</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" id="navPrintBtn">Print CV</button>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">
+        Menu
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#interests">Interests &amp; Skills</a></li>
+        <li><a href="#project">Academic Project</a></li>
+        <li><a href="#roadmap">Development Roadmap</a></li>
+        <li><a href="#goals">Goals &amp; Targets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline" id="mobilePrintBtn">Print CV</button>
+        <button type="button" class="btn btn-primary" data-copy="haneeshsrikarthikeya@gmail.com" data-label="Email">Copy Email</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">B.Tech Aerospace Engineering · Punjab, India</div>
+          <h1>Haneesh Sri Karthikeya Anumalasetti</h1>
+          <p class="hero-role">Aspiring Rocket Propulsion &amp; Research Engineer</p>
+          <p class="hero-summary">
+            Motivated Aerospace Engineering student at Lovely Professional University with a strong interest in rocket propulsion, aerospace research, and advanced propulsion technologies. Aspiring to build expertise in both liquid and solid rocket propulsion systems, pursue postgraduate studies abroad, and contribute to aerospace research and development.
+          </p>
+
+          <div class="hero-actions" style="align-items:center;">
+            <a href="mailto:haneeshsrikarthikeya@gmail.com" class="icon-link-btn" aria-label="Email via Gmail" title="Gmail: haneeshsrikarthikeya@gmail.com">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/haneesh-anumalasetti-b30867444" target="_blank" rel="noopener noreferrer" class="icon-link-btn" aria-label="Open LinkedIn Profile" title="LinkedIn Profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="https://maps.google.com/?q=Lovely+Professional+University,+Punjab,+India" target="_blank" rel="noopener noreferrer" class="icon-link-btn" aria-label="Open Location on Maps" title="Lovely Professional University, Punjab, India">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </a>
+            <a href="#roadmap" class="btn btn-subtle">View 8-Semester Plan</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <div class="meta-label">University</div>
+              <div class="meta-value">Lovely Professional University</div>
+            </div>
+            <div>
+              <div class="meta-label">Current CGPA</div>
+              <div class="meta-value">7.0 / 10</div>
+            </div>
+            <div>
+              <div class="meta-label">Minor Specialisation</div>
+              <div class="meta-value">Aircraft Maintenance</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="schematic-card" aria-label="Minimalist rocket nozzle technical schematic">
+          <div class="schematic-header">
+            <span>FIG 01 · NOZZLE PROFILE</span>
+            <span>PROPULSION FOCUS</span>
+          </div>
+          <div class="nozzle-stage" id="nozzle3DStage" role="img" aria-label="Interactive 3D De Laval rocket propulsion nozzle model">
+            <span class="nozzle-hint">Drag · Scroll · Dbl-click reset</span>
+          </div>
+          <div class="schematic-caption">
+            <span>Liquid &amp; Solid Systems</span>
+            <span style="font-family:var(--font-mono); font-size:0.7rem; color:var(--accent);">LPU · B.TECH</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">01 / Education</span>
+            <h2 class="section-title">Academic Background</h2>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div>
+            <span class="badge badge-current" style="margin-bottom:12px;">In Progress</span>
+            <h3 class="edu-degree">Bachelor of Technology (B.Tech), Aerospace Engineering</h3>
+            <p class="edu-school">Lovely Professional University (LPU), Punjab, India</p>
+          </div>
+          <div class="edu-metrics">
+            <div>
+              <div class="meta-label">Current CGPA</div>
+              <div class="edu-metric-num">7.0 <span style="font-size:0.95rem; color:var(--ink-subtle);">/ 10</span></div>
+            </div>
+            <div>
+              <div class="meta-label">Minor Specialisation</div>
+              <div class="edu-metric-text">Aircraft Maintenance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Interests & Technical Skills -->
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">02 / Focus Areas</span>
+            <h2 class="section-title">Career Interests &amp; Technical Focus</h2>
+            <p class="section-subtitle">Core research areas in propulsion and thermal sciences alongside current engineering foundations and planned technical tools.</p>
+          </div>
+        </div>
+
+        <div class="card-soft" style="margin-bottom:24px;">
+          <div class="meta-label" style="margin-bottom:14px;">Research &amp; Career Interests</div>
+          <div class="tag-row">
+            <span class="pill"><span class="pill-dot"></span>Liquid and solid rocket propulsion</span>
+            <span class="pill"><span class="pill-dot"></span>Rocket combustion and thermodynamics</span>
+            <span class="pill"><span class="pill-dot"></span>Propulsion system performance</span>
+            <span class="pill"><span class="pill-dot"></span>Nozzle flow theory</span>
+            <span class="pill"><span class="pill-dot"></span>Heat transfer and thermal management</span>
+            <span class="pill"><span class="pill-dot"></span>Aerospace materials</span>
+            <span class="pill"><span class="pill-dot"></span>Experimental aerospace research</span>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <span class="badge badge-current">Current Foundations</span>
+            <ul class="skill-list current">
+              <li>Aerospace engineering fundamentals</li>
+              <li>Basic aerodynamics</li>
+              <li>Engineering mathematics and physics</li>
+              <li>Technical documentation</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="badge badge-planned">Planned Development</span>
+            <ul class="skill-list planned">
+              <li>CAD modelling</li>
+              <li>MATLAB and Python for engineering applications</li>
+              <li>ANSYS simulation and analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Project -->
+    <section class="section" id="project">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">03 / Hands-On Work</span>
+            <h2 class="section-title">Academic Project</h2>
+          </div>
+        </div>
+
+        <article class="project-card">
+          <div>
+            <span class="badge badge-current">Academic Project</span>
+            <h3 class="project-title">Hand-Launched Glider Model</h3>
+            <ul class="project-points">
+              <li>Participated in the development of a lightweight glider model.</li>
+              <li>Explored basic aerodynamic principles, including lift, drag, and stability.</li>
+              <li>Gained practical exposure to model construction and flight-related concepts.</li>
+            </ul>
+          </div>
+
+          <div class="airfoil-box">
+            <div class="meta-label" style="margin-bottom:10px;">Aerodynamic Forces</div>
+            <svg viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto;" role="img" aria-label="Minimalist airfoil lift and drag vector diagram">
+              <!-- Lift vector -->
+              <line x1="92" y1="66" x2="92" y2="20" stroke="#B8502C" stroke-width="1.5" />
+              <polyline points="87,26 92,19 97,26" stroke="#B8502C" stroke-width="1.5" fill="none" />
+              <text x="100" y="28" fill="#B8502C" font-family="IBM Plex Mono, monospace" font-size="9">LIFT</text>
+              <!-- Drag vector -->
+              <line x1="158" y1="74" x2="204" y2="74" stroke="#5C574F" stroke-width="1.4" />
+              <polyline points="198,69 205,74 198,79" stroke="#5C574F" stroke-width="1.4" fill="none" />
+              <text x="166" y="90" fill="#5C574F" font-family="IBM Plex Mono, monospace" font-size="9">DRAG</text>
+              <!-- Airfoil profile -->
+              <path d="M36 74 C52 54, 108 54, 174 74 C126 79, 64 82, 36 74 Z" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.6" />
+              <!-- Relative airflow -->
+              <line x1="10" y1="108" x2="148" y2="108" stroke="#D0C7B9" stroke-dasharray="4 4" stroke-width="1.1" />
+              <text x="12" y="122" fill="#857E73" font-family="IBM Plex Mono, monospace" font-size="8">STABILITY · FLIGHT CONCEPTS</text>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Professional Development Plan -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">04 / Professional Development Plan</span>
+            <h2 class="section-title">Semester-Wise Roadmap</h2>
+            <p class="section-subtitle">A planned pathway from engineering foundations to focused rocket propulsion research across eight semesters.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter semesters by stage">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (1–8)</button>
+            <button type="button" class="filter-btn" data-filter="foundations" role="tab" aria-selected="false">Sem 1–2</button>
+            <button type="button" class="filter-btn" data-filter="propulsion" role="tab" aria-selected="false">Sem 3–4</button>
+            <button type="button" class="filter-btn" data-filter="advanced" role="tab" aria-selected="false">Sem 5–6</button>
+            <button type="button" class="filter-btn" data-filter="research" role="tab" aria-selected="false">Sem 7–8</button>
+          </div>
+        </div>
+
+        <div class="roadmap-grid" id="roadmapGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications, Internships, Higher Ed & Objective -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">05 / Trajectory</span>
+            <h2 class="section-title">Certifications, Targets &amp; Higher Education</h2>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:24px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+            <h3 style="font-family:var(--font-serif); font-size:1.3rem; font-weight:500;">Certification Roadmap</h3>
+            <span class="badge badge-planned">Planned · Not Yet Completed</span>
+          </div>
+          <ul class="cert-grid">
+            <li><span class="cert-num">01</span>SOLIDWORKS CSWA, followed by CSWP after practical experience</li>
+            <li><span class="cert-num">02</span>MATLAB and Simulink training</li>
+            <li><span class="cert-num">03</span>ANSYS introductory training</li>
+            <li><span class="cert-num">04</span>Siemens NX CAD training</li>
+            <li><span class="cert-num">05</span>Python for engineering applications</li>
+            <li><span class="cert-num">06</span>Research methodology and scientific writing</li>
+            <li><span class="cert-num">07</span>Laboratory safety and instrumentation fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="two-col" style="margin-bottom:24px;">
+          <div class="card-soft">
+            <div class="meta-label">Internship &amp; Research Targets</div>
+            <p style="font-size:0.86rem; color:var(--ink-muted); margin-top:6px;">
+              Future opportunities to explore, subject to eligibility and openings:
+            </p>
+            <div class="target-tags">
+              <span class="target-tag">ISRO research centres</span>
+              <span class="target-tag">DRDO laboratories</span>
+              <span class="target-tag">Hindustan Aeronautics Limited (HAL)</span>
+              <span class="target-tag">Aerospace manufacturing companies</span>
+              <span class="target-tag">University propulsion research laboratories</span>
+              <span class="target-tag">Private aerospace R&amp;D organisations</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="meta-label">Higher Education Goal</div>
+            <h3 style="font-family:var(--font-serif); font-size:1.25rem; font-weight:500; margin:10px 0 12px;">
+              Master's Degree Abroad in Aerospace Engineering
+            </h3>
+            <p style="font-size:0.92rem; color:var(--ink-muted); margin-bottom:14px;">
+              Focused on <strong>Propulsion</strong> or a related research specialisation.
+            </p>
+            <p style="font-size:0.88rem; color:var(--ink-muted);">
+              <strong style="color:var(--ink);">Development priorities:</strong> strengthen academic performance; build meaningful research and project experience; obtain strong academic recommendations; meet English-language and university admission requirements; and explore scholarships and funded research opportunities.
+            </p>
+          </div>
+        </div>
+
+        <div class="objective-box">
+          <div class="meta-label">Career Objective</div>
+          <blockquote class="objective-quote">
+            “To become a skilled Rocket Propulsion Engineer and contribute to advanced aerospace research through continuous learning, practical engineering experience and research-driven innovation.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">06 / Contact</span>
+            <h2 class="section-title">Connect</h2>
+            <p class="section-subtitle">Open to aerospace research discussions, academic collaborations, and future propulsion internship opportunities.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:haneeshsrikarthikeya@gmail.com" class="contact-card" aria-label="Email Haneesh via Gmail">
+            <span class="contact-symbol" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+            </span>
+            <div class="contact-info">
+              <div class="meta-label">Gmail</div>
+              <div class="contact-val" style="margin-top:3px; font-size:0.88rem;">haneeshsrikarthikeya@gmail.com</div>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/haneesh-anumalasetti-b30867444" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Open Haneesh's LinkedIn Profile">
+            <span class="contact-symbol" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </span>
+            <div class="contact-info">
+              <div class="meta-label">LinkedIn</div>
+              <div class="contact-val" style="margin-top:3px; font-size:0.88rem;">haneesh-anumalasetti</div>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://maps.google.com/?q=Lovely+Professional+University,+Punjab,+India" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Open Lovely Professional University on Google Maps">
+            <span class="contact-symbol" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div class="contact-info">
+              <div class="meta-label">Location</div>
+              <div class="contact-val" style="margin-top:3px; font-size:0.88rem;">LPU, Punjab, India</div>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Haneesh Sri Karthikeya Anumalasetti · Aerospace Engineering</span>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <a href="mailto:haneeshsrikarthikeya@gmail.com" class="icon-link-btn" style="width:34px; height:34px;" aria-label="Email via Gmail" title="Gmail">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="M22 6l-10 7L2 6" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/haneesh-anumalasetti-b30867444" target="_blank" rel="noopener noreferrer" class="icon-link-btn" style="width:34px; height:34px;" aria-label="LinkedIn Profile" title="LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="#top" class="back-top" style="font-family:var(--font-mono); font-size:0.74rem; text-transform:uppercase; letter-spacing:0.06em; margin-left:6px;">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const semesters = [
+        {
+          num: 'Semester 01',
+          stage: 'foundations',
+          phase: 'Foundation',
+          title: 'Engineering Foundations',
+          desc: 'Strengthen mathematics, physics and aerospace fundamentals. Complete a basic aerodynamics or glider-related project. Learn engineering drawing and introductory CAD.'
+        },
+        {
+          num: 'Semester 02',
+          stage: 'foundations',
+          phase: 'Foundation',
+          title: 'Core Engineering Knowledge',
+          desc: 'Build foundations in thermodynamics and fluid mechanics. Begin MATLAB fundamentals. Study introductory liquid and solid propulsion concepts. Prepare a technical literature review.'
+        },
+        {
+          num: 'Semester 03',
+          stage: 'propulsion',
+          phase: 'Propulsion & Thermal',
+          title: 'Propulsion Fundamentals',
+          desc: 'Study propulsion principles, heat transfer and aerospace materials. Complete a faculty-guided propulsion mini-project. Develop 3D CAD modelling skills.'
+        },
+        {
+          num: 'Semester 04',
+          stage: 'propulsion',
+          phase: 'Propulsion & Thermal',
+          title: 'Combustion & Thermal Sciences',
+          desc: 'Study combustion fundamentals and turbomachinery concepts. Learn measurement, instrumentation and laboratory practices. Present an academic technical seminar or poster.'
+        },
+        {
+          num: 'Semester 05',
+          stage: 'advanced',
+          phase: 'Advanced & Lab',
+          title: 'Advanced Propulsion Learning',
+          desc: 'Explore advanced liquid and solid propulsion theory. Study nozzle flow and propulsion performance. Apply for eligible aerospace internships and research opportunities.'
+        },
+        {
+          num: 'Semester 06',
+          stage: 'advanced',
+          phase: 'Advanced & Lab',
+          title: 'Research & Practical Exposure',
+          desc: 'Undertake a supervised propulsion research project. Develop experimental methods and technical data-analysis skills. Explore aerospace research laboratory opportunities.'
+        },
+        {
+          num: 'Semester 07',
+          stage: 'research',
+          phase: 'Research & Thesis',
+          title: 'Research Specialisation',
+          desc: 'Identify a focused research question in rocket propulsion. Seek research or industry internship experience. Shortlist international postgraduate programmes and supervisors.'
+        },
+        {
+          num: 'Semester 08',
+          stage: 'research',
+          phase: 'Research & Thesis',
+          title: 'Final-Year Research',
+          desc: 'Complete a final-year project in an approved propulsion research area. Prepare a technical report and research presentation. Apply for suitable international Master\u2019s programmes and scholarships.'
+        }
+      ];
+
+      const roadmapGrid = document.getElementById('roadmapGrid');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+
+      function renderSemesters(filter) {
+        const items = filter === 'all'
+          ? semesters
+          : semesters.filter(function (s) { return s.stage === filter; });
+
+        roadmapGrid.innerHTML = items.map(function (s) {
+          return (
+            '<article class="sem-card">' +
+              '<div class="sem-top">' +
+                '<span class="sem-index">' + s.num + '</span>' +
+                '<span class="sem-phase">' + s.phase + '</span>' +
+              '</div>' +
+              '<h3 class="sem-title">' + s.title + '</h3>' +
+              '<p class="sem-desc">' + s.desc + '</p>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          renderSemesters(btn.getAttribute('data-filter'));
+        });
+      });
+
+      renderSemesters('all');
+
+      // Mobile drawer
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = mobileDrawer.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.textContent = isOpen ? 'Close' : 'Menu';
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileDrawer.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.textContent = 'Menu';
+        });
+      });
+
+      // Print buttons
+      function triggerPrint() {
+        window.print();
+      }
+      document.getElementById('navPrintBtn').addEventListener('click', triggerPrint);
+      document.getElementById('mobilePrintBtn').addEventListener('click', triggerPrint);
+
+      // Copy to clipboard with fallback & toast
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2400);
+      }
+
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(label + ' copied to clipboard');
+          }).catch(function () {
+            fallbackCopy(text, label);
+          });
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+
+      function fallbackCopy(text, label) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast(label + ' copied to clipboard');
+        } catch (err) {
+          showToast('Copy failed — please select manually');
+        }
+        document.body.removeChild(textarea);
+      }
+
+      document.querySelectorAll('[data-copy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          copyText(btn.getAttribute('data-copy'), btn.getAttribute('data-label') || 'Text');
+        });
+      });
+
+      // Ultra-realistic Interactive 3D De Laval Rocket Nozzle inside .schematic-card
+      (function initNozzle3D() {
+        const container = document.getElementById('nozzle3DStage');
+        if (!container || typeof THREE === 'undefined') return;
+
+        let renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+        } catch (e) {
+          return;
+        }
+
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.12;
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        container.insertBefore(renderer.domElement, container.firstChild);
+
+        const scene = new THREE.Scene();
+
+        const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+        const defaultSpherical = { radius: 7.4, theta: 0.62, phi: 1.34 };
+        const targetSpherical = { radius: defaultSpherical.radius, theta: defaultSpherical.theta, phi: defaultSpherical.phi };
+        const currentSpherical = { radius: defaultSpherical.radius, theta: defaultSpherical.theta, phi: defaultSpherical.phi };
+
+        // Procedural warm studio environment map for realistic PBR metallic reflections
+        function createStudioEnvMap() {
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          const envScene = new THREE.Scene();
+          envScene.background = new THREE.Color(0x3A3530);
+
+          // Bright overhead studio softbox
+          const topLight = new THREE.Mesh(
+            new THREE.PlaneGeometry(16, 16),
+            new THREE.MeshBasicMaterial({ color: 0xFFFDF9, side: THREE.DoubleSide })
+          );
+          topLight.position.set(0, 9, 0);
+          topLight.rotation.x = Math.PI / 2;
+          envScene.add(topLight);
+
+          // Crisp vertical key strip light (creates photorealistic longitudinal metallic highlight)
+          const keyStrip = new THREE.Mesh(
+            new THREE.PlaneGeometry(3.2, 14),
+            new THREE.MeshBasicMaterial({ color: 0xFFF8EE, side: THREE.DoubleSide })
+          );
+          keyStrip.position.set(7.5, 2.5, 6.5);
+          keyStrip.lookAt(0, 0, 0);
+          envScene.add(keyStrip);
+
+          // Dark negative-fill flags for rich metallic contrast
+          const darkFlag1 = new THREE.Mesh(
+            new THREE.PlaneGeometry(7, 14),
+            new THREE.MeshBasicMaterial({ color: 0x12100E, side: THREE.DoubleSide })
+          );
+          darkFlag1.position.set(-7.5, 1, 5.5);
+          darkFlag1.lookAt(0, 0, 0);
+          envScene.add(darkFlag1);
+
+          const darkFlag2 = new THREE.Mesh(
+            new THREE.PlaneGeometry(8, 12),
+            new THREE.MeshBasicMaterial({ color: 0x181512, side: THREE.DoubleSide })
+          );
+          darkFlag2.position.set(6, -1, -7);
+          darkFlag2.lookAt(0, 0, 0);
+          envScene.add(darkFlag2);
+
+          // Secondary warm rim strip
+          const rimStrip = new THREE.Mesh(
+            new THREE.PlaneGeometry(2.6, 12),
+            new THREE.MeshBasicMaterial({ color: 0xF5D9C4, side: THREE.DoubleSide })
+          );
+          rimStrip.position.set(-6.5, 3, -6);
+          rimStrip.lookAt(0, 0, 0);
+          envScene.add(rimStrip);
+
+          // Warm studio bounce floor
+          const floorBounce = new THREE.Mesh(
+            new THREE.PlaneGeometry(18, 18),
+            new THREE.MeshBasicMaterial({ color: 0xC9BBAE, side: THREE.DoubleSide })
+          );
+          floorBounce.position.set(0, -8, 0);
+          floorBounce.rotation.x = -Math.PI / 2;
+          envScene.add(floorBounce);
+
+          const rt = pmrem.fromScene(envScene, 0.035);
+          pmrem.dispose();
+          return rt.texture;
+        }
+
+        scene.environment = createStudioEnvMap();
+
+        // Procedural brushed & heat-tinted metal textures
+        function createBellTextures() {
+          const c = document.createElement('canvas');
+          c.width = 512;
+          c.height = 512;
+          const ctx = c.getContext('2d');
+
+          // Subtle heat-oxidized Inconel/titanium gradient along nozzle axis
+          const grad = ctx.createLinearGradient(0, 0, 0, 512);
+          grad.addColorStop(0.0, '#7B746C');
+          grad.addColorStop(0.28, '#9A8472');
+          grad.addColorStop(0.45, '#B4886A');
+          grad.addColorStop(0.68, '#8E8882');
+          grad.addColorStop(1.0, '#6F6A64');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 512, 512);
+
+          // Fine circumferential machining & regenerative cooling channels
+          for (let y = 0; y < 512; y += 3) {
+            ctx.fillStyle = y % 6 === 0 ? 'rgba(255,255,255,0.055)' : 'rgba(28,27,25,0.065)';
+            ctx.fillRect(0, y, 512, 1);
+          }
+          for (let x = 0; x < 512; x += 6) {
+            ctx.fillStyle = 'rgba(28,27,25,0.04)';
+            ctx.fillRect(x, 0, 2, 512);
+          }
+
+          const colorTex = new THREE.CanvasTexture(c);
+          colorTex.encoding = THREE.sRGBEncoding;
+          colorTex.wrapS = THREE.RepeatWrapping;
+          colorTex.wrapT = THREE.ClampToEdgeWrapping;
+
+          // Bump map for fine regenerative cooling ribs
+          const b = document.createElement('canvas');
+          b.width = 512;
+          b.height = 512;
+          const bctx = b.getContext('2d');
+          bctx.fillStyle = '#808080';
+          bctx.fillRect(0, 0, 512, 512);
+          for (let x = 0; x < 512; x += 6) {
+            bctx.fillStyle = '#B8B8B8';
+            bctx.fillRect(x, 0, 3, 512);
+            bctx.fillStyle = '#4A4A4A';
+            bctx.fillRect(x + 3, 0, 2, 512);
+          }
+          const bumpTex = new THREE.CanvasTexture(b);
+          bumpTex.wrapS = THREE.RepeatWrapping;
+          bumpTex.wrapT = THREE.ClampToEdgeWrapping;
+
+          return { colorTex: colorTex, bumpTex: bumpTex };
+        }
+
+        const textures = createBellTextures();
+
+        // Studio Lights
+        const hemiLight = new THREE.HemisphereLight(0xFFFDF8, 0xD8CFC2, 0.85);
+        scene.add(hemiLight);
+
+        const keyLight = new THREE.DirectionalLight(0xFFF8EE, 1.35);
+        keyLight.position.set(4.5, 5.5, 4.5);
+        keyLight.castShadow = true;
+        keyLight.shadow.mapSize.width = 1024;
+        keyLight.shadow.mapSize.height = 1024;
+        keyLight.shadow.bias = -0.0005;
+        scene.add(keyLight);
+
+        const fillLight = new THREE.DirectionalLight(0xF2E9DC, 0.55);
+        fillLight.position.set(-4.5, 2.0, -3.5);
+        scene.add(fillLight);
+
+        const rimLight = new THREE.PointLight(0xD67A52, 0.9, 12);
+        rimLight.position.set(0.0, -2.5, 1.5);
+        scene.add(rimLight);
+
+        // Materials
+        const bellOuterMat = new THREE.MeshStandardMaterial({
+          map: textures.colorTex,
+          bumpMap: textures.bumpTex,
+          bumpScale: 0.026,
+          metalness: 0.92,
+          roughness: 0.24
+        });
+
+        const bellInnerMat = new THREE.MeshStandardMaterial({
+          color: 0x9C5535,
+          metalness: 0.85,
+          roughness: 0.34,
+          side: THREE.BackSide
+        });
+
+        const darkTitaniumMat = new THREE.MeshStandardMaterial({
+          color: 0x45413C,
+          metalness: 0.86,
+          roughness: 0.34
+        });
+
+        const brushedSteelMat = new THREE.MeshStandardMaterial({
+          color: 0xB8B1A7,
+          metalness: 0.92,
+          roughness: 0.22
+        });
+
+        const copperAlloyMat = new THREE.MeshStandardMaterial({
+          color: 0xC46D43,
+          metalness: 0.9,
+          roughness: 0.24
+        });
+
+        const engineGroup = new THREE.Group();
+        engineGroup.rotation.z = -0.18;
+        scene.add(engineGroup);
+
+        // 1. De Laval Converging-Diverging Bell Profile (Outer + Inner)
+        function nozzleRadius(t) {
+          // t: 0 (top chamber) -> 1 (nozzle exit)
+          if (t < 0.24) {
+            return 0.68;
+          } else if (t < 0.44) {
+            // Smooth convergence to throat
+            const u = (t - 0.24) / 0.20;
+            const smooth = u * u * (3 - 2 * u);
+            return 0.68 - smooth * 0.30; // throat radius 0.38
+          } else {
+            // Parabolic Rao-style diverging bell
+            const u = (t - 0.44) / 0.56;
+            return 0.38 + Math.pow(u, 0.72) * 0.72; // exit radius 1.10
+          }
+        }
+
+        const outerPts = [];
+        const innerPts = [];
+        const steps = 64;
+        const totalHeight = 3.1;
+        for (let i = 0; i <= steps; i++) {
+          const t = i / steps;
+          const y = (totalHeight / 2) - t * totalHeight;
+          const r = nozzleRadius(t);
+          outerPts.push(new THREE.Vector2(r, y));
+          innerPts.push(new THREE.Vector2(Math.max(0.05, r - 0.055), y));
+        }
+
+        const outerBellGeo = new THREE.LatheGeometry(outerPts, 72);
+        const outerBell = new THREE.Mesh(outerBellGeo, bellOuterMat);
+        outerBell.castShadow = true;
+        outerBell.receiveShadow = true;
+        engineGroup.add(outerBell);
+
+        const innerBellGeo = new THREE.LatheGeometry(innerPts, 64);
+        const innerBell = new THREE.Mesh(innerBellGeo, bellInnerMat);
+        engineGroup.add(innerBell);
+
+        // Exit lip bevel ring
+        const exitLip = new THREE.Mesh(
+          new THREE.TorusGeometry(1.072, 0.032, 16, 72),
+          brushedSteelMat
+        );
+        exitLip.rotation.x = Math.PI / 2;
+        exitLip.position.y = -totalHeight / 2;
+        engineGroup.add(exitLip);
+
+        // 2. Injector Dome & Gimbal Mount at top of chamber
+        const domeGeo = new THREE.SphereGeometry(0.68, 48, 24, 0, Math.PI * 2, 0, Math.PI * 0.42);
+        const dome = new THREE.Mesh(domeGeo, darkTitaniumMat);
+        dome.position.y = totalHeight / 2 - 0.14;
+        dome.castShadow = true;
+        engineGroup.add(dome);
+
+        const gimbalCollar = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.24, 0.32, 0.34, 36),
+          brushedSteelMat
+        );
+        gimbalCollar.position.y = totalHeight / 2 + 0.56;
+        engineGroup.add(gimbalCollar);
+
+        const gimbalRing = new THREE.Mesh(
+          new THREE.TorusGeometry(0.26, 0.04, 14, 36),
+          copperAlloyMat
+        );
+        gimbalRing.rotation.x = Math.PI / 2;
+        gimbalRing.position.y = totalHeight / 2 + 0.68;
+        engineGroup.add(gimbalRing);
+
+        // 3. Bolted Chamber Flange & Structural Hoop Bands
+        const flange = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.77, 0.77, 0.11, 56),
+          brushedSteelMat
+        );
+        flange.position.y = totalHeight / 2 - 0.08;
+        flange.castShadow = true;
+        engineGroup.add(flange);
+
+        const boltGeo = new THREE.CylinderGeometry(0.028, 0.028, 0.15, 6);
+        for (let i = 0; i < 16; i++) {
+          const ang = (i / 16) * Math.PI * 2;
+          const bolt = new THREE.Mesh(boltGeo, darkTitaniumMat);
+          bolt.position.set(Math.cos(ang) * 0.72, totalHeight / 2 - 0.08, Math.sin(ang) * 0.72);
+          engineGroup.add(bolt);
+        }
+
+        // Copper-alloy throat cooling manifold collar
+        const throatY = (totalHeight / 2) - 0.44 * totalHeight;
+        const throatCollar = new THREE.Mesh(
+          new THREE.TorusGeometry(0.415, 0.055, 20, 64),
+          copperAlloyMat
+        );
+        throatCollar.rotation.x = Math.PI / 2;
+        throatCollar.position.y = throatY;
+        throatCollar.castShadow = true;
+        engineGroup.add(throatCollar);
+
+        // External structural stiffening bands along the bell
+        const bandTs = [0.58, 0.74, 0.89];
+        bandTs.forEach(function (bt, idx) {
+          const by = (totalHeight / 2) - bt * totalHeight;
+          const br = nozzleRadius(bt) + 0.018;
+          const band = new THREE.Mesh(
+            new THREE.TorusGeometry(br, idx === 1 ? 0.028 : 0.022, 16, 72),
+            idx === 0 ? copperAlloyMat : darkTitaniumMat
+          );
+          band.rotation.x = Math.PI / 2;
+          band.position.y = by;
+          band.castShadow = true;
+          engineGroup.add(band);
+        });
+
+        // 4. Dual Propellant Feed Pipes (curved metal tubing from top manifold to throat collar)
+        function addFeedPipe(sign) {
+          const curve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(sign * 0.42, totalHeight / 2 + 0.36, 0.12),
+            new THREE.Vector3(sign * 0.88, totalHeight / 2 - 0.12, 0.24),
+            new THREE.Vector3(sign * 0.82, totalHeight / 2 - 0.72, 0.16),
+            new THREE.Vector3(sign * 0.46, throatY + 0.02, 0.05)
+          ]);
+          const pipeGeo = new THREE.TubeGeometry(curve, 36, 0.048, 16, false);
+          const pipe = new THREE.Mesh(pipeGeo, brushedSteelMat);
+          pipe.castShadow = true;
+          engineGroup.add(pipe);
+
+          // Pipe clamp ring
+          const clamp = new THREE.Mesh(
+            new THREE.TorusGeometry(0.062, 0.015, 10, 24),
+            copperAlloyMat
+          );
+          clamp.position.set(sign * 0.85, totalHeight / 2 - 0.42, 0.20);
+          clamp.rotation.y = Math.PI / 2;
+          engineGroup.add(clamp);
+        }
+        addFeedPipe(1);
+        addFeedPipe(-1);
+
+        // 5. Subtle Warm Internal Combustion Glow (visible when orbiting underneath)
+        const coreGlow = new THREE.Mesh(
+          new THREE.CircleGeometry(0.36, 36),
+          new THREE.MeshBasicMaterial({
+            color: 0xE8824A,
+            transparent: true,
+            opacity: 0.72,
+            side: THREE.DoubleSide
+          })
+        );
+        coreGlow.rotation.x = Math.PI / 2;
+        coreGlow.position.y = throatY - 0.02;
+        engineGroup.add(coreGlow);
+
+        // Subtle studio ground contact shadow disc
+        const shadowCanvas = document.createElement('canvas');
+        shadowCanvas.width = 256;
+        shadowCanvas.height = 256;
+        const sctx = shadowCanvas.getContext('2d');
+        const sgrad = sctx.createRadialGradient(128, 128, 12, 128, 128, 124);
+        sgrad.addColorStop(0, 'rgba(28, 27, 25, 0.16)');
+        sgrad.addColorStop(0.55, 'rgba(28, 27, 25, 0.06)');
+        sgrad.addColorStop(1, 'rgba(28, 27, 25, 0)');
+        sctx.fillStyle = sgrad;
+        sctx.fillRect(0, 0, 256, 256);
+
+        const shadowDisc = new THREE.Mesh(
+          new THREE.PlaneGeometry(3.2, 3.2),
+          new THREE.MeshBasicMaterial({
+            map: new THREE.CanvasTexture(shadowCanvas),
+            transparent: true,
+            depthWrite: false
+          })
+        );
+        shadowDisc.rotation.x = -Math.PI / 2;
+        shadowDisc.position.y = -1.92;
+        scene.add(shadowDisc);
+
+        // Resize handling
+        function resize() {
+          const w = container.clientWidth || 260;
+          const h = container.clientHeight || 230;
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h, false);
+        }
+        resize();
+        if (typeof ResizeObserver !== 'undefined') {
+          new ResizeObserver(resize).observe(container);
+        } else {
+          window.addEventListener('resize', resize);
+        }
+
+        // Pointer Orbit & Wheel Zoom Controls
+        let isDragging = false;
+        let lastX = 0;
+        let lastY = 0;
+        let userInteractedAt = 0;
+
+        container.addEventListener('pointerdown', function (e) {
+          isDragging = true;
+          lastX = e.clientX;
+          lastY = e.clientY;
+          userInteractedAt = performance.now();
+          if (container.setPointerCapture) {
+            try { container.setPointerCapture(e.pointerId); } catch (_) {}
+          }
+        });
+
+        window.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          const dx = e.clientX - lastX;
+          const dy = e.clientY - lastY;
+          lastX = e.clientX;
+          lastY = e.clientY;
+          targetSpherical.theta -= dx * 0.011;
+          targetSpherical.phi = Math.max(0.32, Math.min(2.75, targetSpherical.phi - dy * 0.011));
+          userInteractedAt = performance.now();
+        });
+
+        window.addEventListener('pointerup', function () {
+          isDragging = false;
+        });
+
+        container.addEventListener('wheel', function (e) {
+          e.preventDefault();
+          targetSpherical.radius = Math.max(4.4, Math.min(10.5, targetSpherical.radius + e.deltaY * 0.005));
+          userInteractedAt = performance.now();
+        }, { passive: false });
+
+        container.addEventListener('dblclick', function () {
+          targetSpherical.radius = defaultSpherical.radius;
+          targetSpherical.theta = defaultSpherical.theta;
+          targetSpherical.phi = defaultSpherical.phi;
+        });
+
+        // Animation loop
+        let animId = null;
+        function animate(now) {
+          animId = requestAnimationFrame(animate);
+
+          // Gentle idle spin when not actively dragged
+          if (!isDragging && (now - userInteractedAt > 1800 || userInteractedAt === 0)) {
+            targetSpherical.theta += 0.0042;
+          }
+
+          currentSpherical.theta += (targetSpherical.theta - currentSpherical.theta) * 0.1;
+          currentSpherical.phi += (targetSpherical.phi - currentSpherical.phi) * 0.1;
+          currentSpherical.radius += (targetSpherical.radius - currentSpherical.radius) * 0.1;
+
+          const sinPhi = Math.sin(currentSpherical.phi);
+          camera.position.set(
+            currentSpherical.radius * sinPhi * Math.sin(currentSpherical.theta),
+            currentSpherical.radius * Math.cos(currentSpherical.phi) - 0.08,
+            currentSpherical.radius * sinPhi * Math.cos(currentSpherical.theta)
+          );
+          camera.lookAt(0, -0.08, 0);
+
+          // Subtle breathing pulse on internal combustion core
+          coreGlow.material.opacity = 0.62 + Math.sin(now * 0.003) * 0.12;
+
+          renderer.render(scene, camera);
+        }
+
+        if (animId) cancelAnimationFrame(animId);
+        requestAnimationFrame(animate);
+      })();
+
+      // Ultra-Realistic Scroll-Driven 3D Stealth Aircraft Assembly Animation
+      (function initScroll3DAnimation() {
+        const layer = document.getElementById('scroll3DLayer');
+        const fillEl = document.getElementById('scrollFill');
+        const stageLabelEl = document.getElementById('scrollStageLabel');
+        if (!layer || typeof THREE === 'undefined') return;
+
+        let renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+        } catch (e) {
+          return;
+        }
+
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.12;
+        layer.appendChild(renderer.domElement);
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(34, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(0, 0.6, 11.2);
+
+        // Warm studio PBR environment map with negative-fill panels for crisp stealth composite & titanium reflections
+        function buildStealthEnv() {
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          const envScene = new THREE.Scene();
+          envScene.background = new THREE.Color(0x524C46);
+
+          const panels = [
+            { pos: [0, 11, 0], size: [20, 20], col: 0xFFFDF8 },
+            { pos: [9, 5, 7], size: [5, 16], col: 0xFFF7EA },
+            { pos: [-9, 3, 6], size: [8, 16], col: 0x161412 },
+            { pos: [7, -2, -9], size: [10, 14], col: 0x1C1916 },
+            { pos: [-8, 5, -7], size: [4, 14], col: 0xF0D2BA },
+            { pos: [0, -10, 0], size: [20, 20], col: 0xD2C7BA }
+          ];
+          panels.forEach(function (p) {
+            const m = new THREE.Mesh(
+              new THREE.PlaneGeometry(p.size[0], p.size[1]),
+              new THREE.MeshBasicMaterial({ color: p.col, side: THREE.DoubleSide })
+            );
+            m.position.set(p.pos[0], p.pos[1], p.pos[2]);
+            m.lookAt(0, 0, 0);
+            envScene.add(m);
+          });
+
+          const tex = pmrem.fromScene(envScene, 0.035).texture;
+          pmrem.dispose();
+          return tex;
+        }
+        scene.environment = buildStealthEnv();
+
+        // Studio 3-point lighting
+        scene.add(new THREE.HemisphereLight(0xFFFDF8, 0xD6CCC0, 0.9));
+        const keyLight = new THREE.DirectionalLight(0xFFF8EE, 1.35);
+        keyLight.position.set(7, 9, 6);
+        scene.add(keyLight);
+        const rimLight = new THREE.DirectionalLight(0xE8B99B, 0.72);
+        rimLight.position.set(-7, -2, -5);
+        scene.add(rimLight);
+
+        // Procedural Radar-Absorbent Composite (RAM) panel-line texture + bump map
+        function createStealthSkinTextures() {
+          const c = document.createElement('canvas');
+          c.width = 512;
+          c.height = 512;
+          const ctx = c.getContext('2d');
+
+          // Warm satin stealth graphite-titanium base (fits light alabaster palette cleanly)
+          const grad = ctx.createLinearGradient(0, 0, 512, 512);
+          grad.addColorStop(0.0, '#625E59');
+          grad.addColorStop(0.45, '#54504B');
+          grad.addColorStop(0.75, '#68635D');
+          grad.addColorStop(1.0, '#4C4844');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 512, 512);
+
+          // Sawtooth low-observable panel seams & RAM tape edges
+          ctx.strokeStyle = 'rgba(28, 27, 25, 0.34)';
+          ctx.lineWidth = 2;
+          for (let y = 48; y < 512; y += 64) {
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            for (let x = 0; x <= 512; x += 32) {
+              ctx.lineTo(x, y + (x % 64 === 0 ? 0 : 12));
+            }
+            ctx.stroke();
+          }
+          // Lighter RAM edge tape highlights
+          ctx.strokeStyle = 'rgba(228, 221, 210, 0.16)';
+          ctx.lineWidth = 3;
+          for (let x = 64; x < 512; x += 96) {
+            ctx.beginPath();
+            ctx.moveTo(x, 0);
+            ctx.lineTo(x + 28, 512);
+            ctx.stroke();
+          }
+
+          const colorTex = new THREE.CanvasTexture(c);
+          colorTex.encoding = THREE.sRGBEncoding;
+          colorTex.wrapS = THREE.RepeatWrapping;
+          colorTex.wrapT = THREE.RepeatWrapping;
+          colorTex.repeat.set(2, 2);
+
+          const b = document.createElement('canvas');
+          b.width = 512;
+          b.height = 512;
+          const bctx = b.getContext('2d');
+          bctx.fillStyle = '#808080';
+          bctx.fillRect(0, 0, 512, 512);
+          bctx.strokeStyle = '#383838';
+          bctx.lineWidth = 2;
+          for (let y = 48; y < 512; y += 64) {
+            bctx.beginPath();
+            bctx.moveTo(0, y);
+            for (let x = 0; x <= 512; x += 32) {
+              bctx.lineTo(x, y + (x % 64 === 0 ? 0 : 12));
+            }
+            bctx.stroke();
+          }
+          const bumpTex = new THREE.CanvasTexture(b);
+          bumpTex.wrapS = THREE.RepeatWrapping;
+          bumpTex.wrapT = THREE.RepeatWrapping;
+          bumpTex.repeat.set(2, 2);
+
+          return { colorTex: colorTex, bumpTex: bumpTex };
+        }
+
+        const skinTex = createStealthSkinTextures();
+
+        // Stealth Materials
+        const matRamComposite = new THREE.MeshStandardMaterial({
+          map: skinTex.colorTex,
+          bumpMap: skinTex.bumpTex,
+          bumpScale: 0.015,
+          metalness: 0.52,
+          roughness: 0.36
+        });
+
+        const matDarkTrim = new THREE.MeshStandardMaterial({
+          color: 0x35322F,
+          metalness: 0.72,
+          roughness: 0.32
+        });
+
+        const matTitanium = new THREE.MeshStandardMaterial({
+          color: 0x8F887F,
+          metalness: 0.9,
+          roughness: 0.24
+        });
+
+        const matCopperEdge = new THREE.MeshStandardMaterial({
+          color: 0xB85D38,
+          metalness: 0.88,
+          roughness: 0.24
+        });
+
+        // Gold-tinted ITO stealth radar-deflecting canopy glass
+        const matCanopyGold = new THREE.MeshStandardMaterial({
+          color: 0xC88A42,
+          metalness: 0.94,
+          roughness: 0.12
+        });
+
+        const matAfterburner = new THREE.MeshBasicMaterial({
+          color: 0xE0743A,
+          transparent: true,
+          opacity: 0.0
+        });
+
+        // Helper: Build lofted chined stealth fuselage from cross-section stations
+        // Each station: { z, w (half-width), topY, chineY, botY }
+        function buildLoftedHull(stations, material) {
+          const ringSize = 8;
+          const positions = [];
+          const uvs = [];
+          const indices = [];
+
+          for (let i = 0; i < stations.length; i++) {
+            const s = stations[i];
+            const vCoord = i / (stations.length - 1);
+            const ring = [
+              [0, s.topY, s.z],
+              [-s.w * 0.56, s.topY * 0.72 + s.chineY * 0.28, s.z],
+              [-s.w, s.chineY, s.z],
+              [-s.w * 0.68, s.botY, s.z],
+              [0, s.botY, s.z],
+              [s.w * 0.68, s.botY, s.z],
+              [s.w, s.chineY, s.z],
+              [s.w * 0.56, s.topY * 0.72 + s.chineY * 0.28, s.z]
+            ];
+            for (let j = 0; j < ringSize; j++) {
+              positions.push(ring[j][0], ring[j][1], ring[j][2]);
+              uvs.push(j / ringSize, vCoord);
+            }
+          }
+
+          for (let i = 0; i < stations.length - 1; i++) {
+            for (let j = 0; j < ringSize; j++) {
+              const nextJ = (j + 1) % ringSize;
+              const a = i * ringSize + j;
+              const b = i * ringSize + nextJ;
+              const c = (i + 1) * ringSize + nextJ;
+              const d = (i + 1) * ringSize + j;
+              indices.push(a, d, c);
+              indices.push(a, c, b);
+            }
+          }
+
+          const geo = new THREE.BufferGeometry();
+          geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+          geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+          geo.setIndex(indices);
+          geo.computeVertexNormals();
+          const mesh = new THREE.Mesh(geo, material);
+          mesh.material.side = THREE.DoubleSide;
+          return mesh;
+        }
+
+        // Helper: Extrude horizontal planar stealth surface in (X, Z)
+        function buildPlanarPart(pointsXZ, thickness, material) {
+          const shape = new THREE.Shape();
+          shape.moveTo(pointsXZ[0][0], -pointsXZ[0][1]);
+          for (let i = 1; i < pointsXZ.length; i++) {
+            shape.lineTo(pointsXZ[i][0], -pointsXZ[i][1]);
+          }
+          shape.closePath();
+
+          const geo = new THREE.ExtrudeGeometry(shape, {
+            depth: thickness,
+            bevelEnabled: true,
+            bevelThickness: thickness * 0.35,
+            bevelSize: 0.025,
+            bevelSegments: 2
+          });
+          geo.rotateX(-Math.PI / 2);
+          geo.translate(0, -thickness / 2, 0);
+          return new THREE.Mesh(geo, material);
+        }
+
+        // Root Aircraft Group (+Z nose forward, -Z tail aft, +Y up)
+        const aircraft = new THREE.Group();
+        scene.add(aircraft);
+
+        // MODULE 1: Center Chined Stealth Fuselage Spine
+        const partFuselage = new THREE.Group();
+        const fuselageStations = [
+          { z: 1.95, w: 0.36, topY: 0.20, chineY: -0.02, botY: -0.14 },
+          { z: 1.15, w: 0.56, topY: 0.29, chineY: -0.01, botY: -0.18 },
+          { z: 0.20, w: 0.72, topY: 0.30, chineY: 0.00, botY: -0.20 },
+          { z: -0.95, w: 0.74, topY: 0.27, chineY: 0.00, botY: -0.18 },
+          { z: -1.85, w: 0.64, topY: 0.21, chineY: 0.00, botY: -0.14 },
+          { z: -2.20, w: 0.54, topY: 0.14, chineY: 0.00, botY: -0.10 }
+        ];
+        partFuselage.add(buildLoftedHull(fuselageStations, matRamComposite));
+
+        // Dorsal internal spine rib accent
+        const spineRib = new THREE.Mesh(new THREE.BoxGeometry(0.10, 0.05, 2.1), matDarkTrim);
+        spineRib.position.set(0, 0.29, -0.55);
+        partFuselage.add(spineRib);
+        aircraft.add(partFuselage);
+
+        // MODULE 2: Forward Faceted Stealth Radome / Nose Cone
+        const partNose = new THREE.Group();
+        const noseStations = [
+          { z: 3.28, w: 0.015, topY: -0.01, chineY: -0.02, botY: -0.03 },
+          { z: 2.75, w: 0.18, topY: 0.09, chineY: -0.02, botY: -0.09 },
+          { z: 1.95, w: 0.36, topY: 0.20, chineY: -0.02, botY: -0.14 }
+        ];
+        partNose.add(buildLoftedHull(noseStations, matRamComposite));
+        const radomeRing = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.03, 0.04), matCopperEdge);
+        radomeRing.position.set(0, 0.0, 1.97);
+        partNose.add(radomeRing);
+        aircraft.add(partNose);
+
+        // MODULE 3: Gold-Tinted Stealth Canopy
+        const partCanopy = new THREE.Group();
+        const canopyGeo = new THREE.SphereGeometry(0.32, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.52);
+        canopyGeo.scale(0.86, 0.85, 2.35);
+        const canopyMesh = new THREE.Mesh(canopyGeo, matCanopyGold);
+        canopyMesh.position.set(0, 0.25, 1.08);
+        partCanopy.add(canopyMesh);
+
+        const canopySill = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.022, 10, 36), matDarkTrim);
+        canopySill.rotation.x = Math.PI / 2;
+        canopySill.scale.set(0.92, 2.32, 1);
+        canopySill.position.set(0, 0.26, 1.08);
+        partCanopy.add(canopySill);
+        aircraft.add(partCanopy);
+
+        // MODULE 4 & 5: Left & Right Swept Stealth Delta Wings (with leading-edge titanium trim)
+        const partWingR = new THREE.Group();
+        const rightWingPts = [
+          [0.58, 0.72],
+          [2.62, -0.68],
+          [2.62, -1.16],
+          [0.64, -1.42]
+        ];
+        partWingR.add(buildPlanarPart(rightWingPts, 0.055, matRamComposite));
+        // Subtle copper/titanium wingtip trim strip
+        const tipR = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.05, 0.46), matCopperEdge);
+        tipR.position.set(2.63, 0, -0.92);
+        partWingR.add(tipR);
+        aircraft.add(partWingR);
+
+        const partWingL = new THREE.Group();
+        const leftWingPts = rightWingPts.map(function (pt) { return [-pt[0], pt[1]]; });
+        partWingL.add(buildPlanarPart(leftWingPts, 0.055, matRamComposite));
+        const tipL = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.05, 0.46), matCopperEdge);
+        tipL.position.set(-2.63, 0, -0.92);
+        partWingL.add(tipL);
+        aircraft.add(partWingL);
+
+        // MODULE 6 & 7: Left & Right Diverterless Supersonic Intakes (DSI)
+        function createIntake(sign) {
+          const g = new THREE.Group();
+          const intakePts = [
+            [sign * 0.46, 0.95],
+            [sign * 0.86, 0.52],
+            [sign * 0.82, -0.58],
+            [sign * 0.56, -0.58]
+          ];
+          const body = buildPlanarPart(intakePts, 0.22, matDarkTrim);
+          body.position.y = -0.02;
+          g.add(body);
+          const lip = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.18, 0.04), matTitanium);
+          lip.position.set(sign * 0.66, -0.02, 0.76);
+          lip.rotation.y = sign * -0.45;
+          g.add(lip);
+          return g;
+        }
+        const partIntakeR = createIntake(1);
+        const partIntakeL = createIntake(-1);
+        aircraft.add(partIntakeR);
+        aircraft.add(partIntakeL);
+
+        // MODULE 8 & 9: Left & Right Canted V-Tails & Horizontal Stabilators
+        function createTailAssembly(sign) {
+          const g = new THREE.Group();
+          // Swept horizontal stabilator
+          const stabPts = [
+            [sign * 0.54, -1.48],
+            [sign * 1.48, -1.96],
+            [sign * 1.44, -2.26],
+            [sign * 0.54, -2.14]
+          ];
+          g.add(buildPlanarPart(stabPts, 0.042, matRamComposite));
+
+          // Outward-canted stealth vertical fin
+          const finShape = new THREE.Shape();
+          finShape.moveTo(0, 0);
+          finShape.lineTo(0.86, 0);
+          finShape.lineTo(1.02, 0.78);
+          finShape.lineTo(0.58, 0.78);
+          finShape.closePath();
+          const finGeo = new THREE.ExtrudeGeometry(finShape, {
+            depth: 0.036,
+            bevelEnabled: true,
+            bevelThickness: 0.012,
+            bevelSize: 0.012,
+            bevelSegments: 2
+          });
+          // Align fin along Z axis (root from z=-1.32 to z=-2.20)
+          finGeo.rotateY(Math.PI / 2);
+          finGeo.translate(-0.018, 0, -1.32);
+          const finMesh = new THREE.Mesh(finGeo, matRamComposite);
+          finMesh.position.set(sign * 0.54, 0.14, 0);
+          finMesh.rotation.z = sign * -0.46; // 26-degree outward stealth cant
+          g.add(finMesh);
+          return g;
+        }
+        const partTailR = createTailAssembly(1);
+        const partTailL = createTailAssembly(-1);
+        aircraft.add(partTailR);
+        aircraft.add(partTailL);
+
+        // MODULE 10: Twin 2D Rectangular Thrust-Vectoring Exhaust Nozzles
+        const partEngines = new THREE.Group();
+        [-0.31, 0.31].forEach(function (xPos) {
+          const shroud = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.21, 0.58), matTitanium);
+          shroud.position.set(xPos, 0.01, -2.24);
+          partEngines.add(shroud);
+
+          const innerNozzle = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.12, 0.44), matDarkTrim);
+          innerNozzle.position.set(xPos, 0.01, -2.35);
+          partEngines.add(innerNozzle);
+
+          const glowCore = new THREE.Mesh(new THREE.PlaneGeometry(0.28, 0.10), matAfterburner);
+          glowCore.position.set(xPos, 0.01, -2.58);
+          glowCore.rotation.y = Math.PI;
+          partEngines.add(glowCore);
+        });
+        aircraft.add(partEngines);
+
+        // Subtle aerodynamic blueprint reference ring & contrail particles
+        const aeroRing = new THREE.Mesh(
+          new THREE.TorusGeometry(2.75, 0.006, 8, 96),
+          new THREE.MeshBasicMaterial({ color: 0xB8502C, transparent: true, opacity: 0.16 })
+        );
+        aeroRing.rotation.x = Math.PI / 2;
+        aircraft.add(aeroRing);
+
+        const trailCount = 40;
+        const trailPos = new Float32Array(trailCount * 3);
+        const trailSpeeds = [];
+        for (let i = 0; i < trailCount; i++) {
+          const isRight = i % 2 === 0;
+          trailPos[i * 3] = (isRight ? 1 : -1) * (0.28 + Math.random() * 0.22);
+          trailPos[i * 3 + 1] = (Math.random() - 0.5) * 0.12;
+          trailPos[i * 3 + 2] = -2.65 - Math.random() * 2.8;
+          trailSpeeds.push(0.025 + Math.random() * 0.03);
+        }
+        const trailGeo = new THREE.BufferGeometry();
+        trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+        const trailMat = new THREE.PointsMaterial({
+          color: 0xB8502C,
+          size: 0.042,
+          transparent: true,
+          opacity: 0.0
+        });
+        const trailPoints = new THREE.Points(trailGeo, trailMat);
+        aircraft.add(trailPoints);
+
+        // Staggered assembly helper: returns 1 (fully exploded) -> 0 (locked in place)
+        function stageExplode(progress, startP, endP) {
+          const t = Math.max(0, Math.min(1, (progress - startP) / (endP - startP)));
+          // Smooth cubic ease-in-out
+          const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          return 1 - eased;
+        }
+
+        // Scroll progress tracking
+        let targetScroll = 0;
+        let smoothScroll = 0;
+
+        function updateScrollTarget() {
+          const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          targetScroll = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+          if (fillEl) {
+            fillEl.style.height = (targetScroll * 100).toFixed(1) + '%';
+          }
+          if (stageLabelEl) {
+            if (targetScroll < 0.24) stageLabelEl.textContent = '01 · COMPONENTS';
+            else if (targetScroll < 0.54) stageLabelEl.textContent = '02 · AIRFRAME';
+            else if (targetScroll < 0.80) stageLabelEl.textContent = '03 · LOCK-IN';
+            else stageLabelEl.textContent = '04 · FLIGHT READY';
+          }
+        }
+
+        window.addEventListener('scroll', updateScrollTarget, { passive: true });
+        updateScrollTarget();
+
+        function onResize() {
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h, false);
+        }
+        onResize();
+        window.addEventListener('resize', onResize);
+
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function renderStealthScroll(now) {
+          requestAnimationFrame(renderStealthScroll);
+
+          smoothScroll += (targetScroll - smoothScroll) * 0.075;
+          const p = smoothScroll;
+
+          // Keep Hero pristine, then fade stealth aircraft cleanly in as user scrolls
+          const visibility = Math.min(1, Math.max(0, (p - 0.03) / 0.12));
+          layer.style.opacity = window.innerWidth <= 960
+            ? (visibility * 0.45).toFixed(3)
+            : (visibility * 0.90).toFixed(3);
+
+          // Smooth cinematic flight path along right/left page margins so text stays readable
+          const sideSweep = Math.sin(p * Math.PI * 1.85) * 2.4;
+          aircraft.position.x = window.innerWidth <= 960 ? 0.4 : (1.55 + sideSweep * 0.65);
+          aircraft.position.y = Math.sin(p * Math.PI * 1.4) * 0.35 - 0.1;
+
+          // Attitude choreography: starts tilted for clear exploded-view inspection, banks into sleek flight
+          const idleDrift = reduceMotion ? 0 : Math.sin(now * 0.0007) * 0.05;
+          aircraft.rotation.y = -0.65 + p * Math.PI * 1.65 + idleDrift;
+          aircraft.rotation.x = 0.42 - p * 0.24 + Math.sin(p * Math.PI * 2) * 0.14;
+          aircraft.rotation.z = -0.18 + Math.sin(p * Math.PI * 1.6) * 0.26;
+
+          // Staggered Precision Assembly Choreography (disassembled -> locked flush)
+          const exIntakes = reduceMotion ? 0 : stageExplode(p, 0.12, 0.42);
+          const exWings   = reduceMotion ? 0 : stageExplode(p, 0.20, 0.56);
+          const exEngines = reduceMotion ? 0 : stageExplode(p, 0.32, 0.66);
+          const exTails   = reduceMotion ? 0 : stageExplode(p, 0.40, 0.72);
+          const exNose    = reduceMotion ? 0 : stageExplode(p, 0.46, 0.76);
+          const exCanopy  = reduceMotion ? 0 : stageExplode(p, 0.54, 0.82);
+
+          // Apply exact axial offsets
+          partIntakeR.position.set(exIntakes * 1.15, -exIntakes * 0.42, exIntakes * 0.35);
+          partIntakeL.position.set(-exIntakes * 1.15, -exIntakes * 0.42, exIntakes * 0.35);
+
+          partWingR.position.set(exWings * 1.75, -exWings * 0.18, -exWings * 0.32);
+          partWingR.rotation.z = -exWings * 0.14;
+          partWingL.position.set(-exWings * 1.75, -exWings * 0.18, -exWings * 0.32);
+          partWingL.rotation.z = exWings * 0.14;
+
+          partEngines.position.set(0, -exEngines * 0.22, -exEngines * 1.65);
+
+          partTailR.position.set(exTails * 0.95, exTails * 0.85, -exTails * 0.95);
+          partTailL.position.set(-exTails * 0.95, exTails * 0.85, -exTails * 0.95);
+
+          partNose.position.set(0, exNose * 0.12, exNose * 1.55);
+
+          partCanopy.position.set(0, exCanopy * 1.35, exCanopy * 0.22);
+
+          // Reference blueprint ring shrinks and fades gently as assembly completes
+          aeroRing.rotation.z = p * Math.PI * 2.0;
+          aeroRing.scale.setScalar(0.88 + exWings * 0.24);
+          aeroRing.material.opacity = 0.08 + exWings * 0.16;
+
+          // Afterburner glow & exhaust stream ignite once assembled (78% -> 100%)
+          const flightReady = Math.max(0, Math.min(1, (p - 0.76) / 0.20));
+          matAfterburner.opacity = flightReady * (0.72 + Math.sin(now * 0.008) * 0.14);
+          trailMat.opacity = flightReady * 0.55;
+
+          if (flightReady > 0.01 && !reduceMotion) {
+            const arr = trailGeo.attributes.position.array;
+            for (let i = 0; i < trailCount; i++) {
+              arr[i * 3 + 2] -= trailSpeeds[i] * (1 + flightReady * 2.4);
+              if (arr[i * 3 + 2] < -5.6) {
+                arr[i * 3 + 2] = -2.62;
+              }
+            }
+            trailGeo.attributes.position.needsUpdate = true;
+          }
+
+          renderer.render(scene, camera);
+        }
+
+        requestAnimationFrame(renderStealthScroll);
+      })();
+    })();
+  </script>
+</body>
+</html>
